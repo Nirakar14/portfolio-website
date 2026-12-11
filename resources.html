@@ -7,118 +7,67 @@
   <meta name="description" content="Resources, documents, and reference PDFs shared by Nirakar Nepal." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
 
 <style>
-/* =============================================================
-   NIRAKAR NEPAL — RESOURCES PAGE
-   (reuses the same design tokens as your main site)
-   ============================================================= */
-:root {
-  --bg:#F5F4F0; --bg-alt:#ECEAE4; --surface:#FFFFFF; --border:#DEDBD2;
-  --text:#18171A; --muted:#74716B; --accent:#1B5E35; --accent-lt:#E8F2EC;
-  --nav-h:64px; --max-w:1080px; --r:6px; --r-lg:14px;
-  --ease:cubic-bezier(0.16,1,0.3,1); --t:0.3s cubic-bezier(0.16,1,0.3,1);
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+/* RESOURCES PAGE: same colours and fonts as index.html */
+:root{--paper:#fcfcfa;--ink:#22303a;--muted:#59666f;--rule:#d6d9d4;--accent:#2f5f66;--blue:#4a6580;--serif:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 1.05rem/1.6 'Source Sans 3',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
 a{color:inherit;text-decoration:none}
-ul{list-style:none}
-button{cursor:pointer;border:none;background:none;font-family:inherit}
-.wrap{max-width:var(--max-w);margin:0 auto;padding:0 2rem}
-
-/* ── NAVBAR ───────────────────────────────────────────────── */
-#nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:200;
-  background:rgba(245,244,240,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--border);box-shadow:0 2px 20px rgba(0,0,0,.05)}
-.nav-in{max-width:var(--max-w);margin:0 auto;padding:0 2rem;height:100%;display:flex;align-items:center;justify-content:space-between}
-.nav-logo{font-family:'DM Serif Display',serif;font-size:1.35rem;color:var(--accent);letter-spacing:.04em}
-.nav-ul{display:flex;align-items:center;gap:.15rem}
-.nav-ul a{font-size:.83rem;color:var(--muted);padding:.38rem .7rem;border-radius:var(--r);transition:color .2s,background .2s}
-.nav-ul a:hover,.nav-ul a.act{color:var(--accent);background:var(--accent-lt)}
-
-/* ── HEADER ───────────────────────────────────────────────── */
-.res-head{padding:calc(var(--nav-h) + 4rem) 0 2.5rem;position:relative;overflow:hidden}
-.res-head::before{content:'';position:absolute;top:0;right:-5%;width:55%;height:120%;
-  background:radial-gradient(ellipse at top right,rgba(27,94,53,.07) 0%,transparent 65%);pointer-events:none}
-.label{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
-.res-title{font-family:'DM Serif Display',serif;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin-bottom:.8rem}
-.res-sub{font-size:1rem;color:var(--muted);max-width:560px}
-
-/* ── CONTROLS (search + filters) ──────────────────────────── */
-.controls{position:sticky;top:var(--nav-h);z-index:50;background:rgba(245,244,240,.92);
-  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:1.2rem 0;border-bottom:1px solid var(--border)}
-.search-box{position:relative;margin-bottom:1.1rem}
-.search-box input{width:100%;padding:.85rem 1rem .85rem 2.7rem;font-size:.95rem;font-family:inherit;
-  background:var(--surface);border:1.5px solid var(--border);border-radius:var(--r);color:var(--text);transition:border-color .2s}
-.search-box input:focus{outline:none;border-color:var(--accent)}
-.search-box input::placeholder{color:var(--muted)}
-.search-ico{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1rem}
-.filters{display:flex;gap:.55rem;flex-wrap:wrap}
-.chip{padding:.4rem 1rem;border:1.5px solid var(--border);border-radius:100px;font-size:.82rem;
-  color:var(--muted);background:var(--surface);transition:var(--t)}
-.chip:hover{border-color:var(--accent);color:var(--accent)}
-.chip.act{background:var(--accent);color:#fff;border-color:var(--accent)}
-
-/* ── RESOURCE GRID ────────────────────────────────────────── */
-.res-section{padding:2.8rem 0 .5rem}
-.cat-title{font-family:'DM Serif Display',serif;font-size:1.5rem;margin-bottom:1.3rem;display:flex;align-items:center;gap:.7rem}
-.cat-count{font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:500;color:var(--accent);
-  background:var(--accent-lt);padding:.15rem .6rem;border-radius:100px}
-.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem}
-
-.res-card{display:flex;gap:1rem;align-items:flex-start;background:var(--surface);border:1px solid var(--border);
-  border-radius:var(--r-lg);padding:1.4rem;position:relative;overflow:hidden;transition:var(--t)}
-.res-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--accent);transition:height .45s var(--ease)}
-.res-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 34px rgba(27,94,53,.12)}
-.res-card:hover::before{height:100%}
-.res-ico{width:46px;height:46px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
-  background:var(--accent-lt);border-radius:var(--r);font-size:1.2rem}
-.res-body{flex:1;min-width:0}
-.res-card h3{font-family:'DM Serif Display',serif;font-size:1.05rem;line-height:1.35;margin-bottom:.3rem;transition:color .2s}
-.res-card:hover h3{color:var(--accent)}
-.res-card p{font-size:.83rem;color:var(--muted);line-height:1.55;margin-bottom:.7rem}
-.res-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
-.res-tag{font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-.res-open{font-size:.78rem;font-weight:500;color:var(--accent);opacity:0;transition:opacity .3s,transform .3s}
-.res-card:hover .res-open{opacity:1;transform:translateX(2px)}
-
-/* Empty state when search finds nothing */
-.empty{text-align:center;padding:4rem 0;color:var(--muted)}
-.empty-ico{font-size:2.5rem;opacity:.35;margin-bottom:.8rem}
-
-/* ── FOOTER ───────────────────────────────────────────────── */
-footer{background:var(--text);color:rgba(255,255,255,.42);padding:1.4rem 0;font-size:.78rem;margin-top:3rem}
-.foot-in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
-.foot-in a{color:rgba(255,255,255,.42);transition:color .2s}
-.foot-in a:hover{color:#fff}
-
-@media(max-width:700px){
-  .nav-ul a:not(.act){display:none}  /* keep nav clean on mobile */
-  .res-grid{grid-template-columns:1fr}
-}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+#nav{border-bottom:1px solid var(--rule)}
+.nav-in{height:60px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:var(--serif);font-size:1.2rem}
+.nav-ul{display:flex;gap:22px}
+.nav-ul a:hover,.nav-ul a.act{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--accent)}
+.res-head{padding:60px 0 44px;background:#e9eef4}
+.res-title{font:400 clamp(2.6rem,7vw,4.6rem)/1.05 var(--serif);letter-spacing:-.025em;margin-bottom:16px}
+.res-sub{max-width:60ch;color:var(--muted)}
+.controls{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--rule);padding:16px 0;z-index:5}
+.controls input{width:100%;font:inherit;font-size:1.08rem;border:1px solid var(--rule);background:var(--paper);padding:11px 16px;color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font:inherit;background:#fff;border:1px solid var(--rule);color:var(--ink);padding:5px 15px;cursor:pointer}
+.chip.act{background:var(--accent);border-color:var(--accent);color:#fff}
+.res-section{padding:48px 0 56px;background:var(--tint)}
+.cat-title{font:400 2rem var(--serif);margin-bottom:22px;padding-bottom:10px;border-bottom:3px solid var(--tone);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.cat-count{font-size:1.05rem;color:var(--tone)}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.res-card{display:flex;gap:16px;padding:18px;background:#fff;border:1px solid var(--rule);border-left:5px solid var(--tone);transition:box-shadow .2s,transform .2s}
+.res-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(34,48,58,.1)}
+.res-ico{flex:0 0 46px;height:58px;background:var(--tint);display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font:600 .78rem var(--serif);color:var(--tone);clip-path:polygon(0 0,70% 0,100% 24%,100% 100%,0 100%)}
+.res-card h3{font:600 1.15rem/1.3 var(--serif)}
+.res-card:hover h3{color:var(--tone)}
+.res-card p{font-size:.95rem;color:var(--muted)}
+.res-foot{font-size:.92rem;margin-top:4px}
+.res-tag{display:none}
+.res-open{color:var(--tone);font-weight:600}
+.empty{text-align:center;padding:80px 20px;color:var(--muted)}
+footer{background:#2b474d;color:#c3d2d3;padding:22px 0;font-size:.92rem}
+.foot-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:600px){.nav-ul a:not(.act):not([href="index.html"]){display:none}.res-grid{grid-template-columns:1fr}.controls{position:static}}
 </style>
 </head>
 <body>
 
 <!-- ═══════════════ NAVBAR ═══════════════ -->
 <nav id="nav">
-  <div class="nav-in">
-    <a class="nav-logo" href="index.html">NN</a>
-    <ul class="nav-ul">
-      <a href="index.html#about">About</a>
-      <a href="index.html#papers">Papers</a>
+  <div class="wrap nav-in">
+    <a class="nav-logo" href="index.html">Nirakar Nepal</a>
+    <div class="nav-ul">
+      <a href="index.html">Home</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#publications">Publications</a>
       <a href="resources.html" class="act">Resources</a>
       <a href="index.html#contact">Contact</a>
-    </ul>
+    </div>
   </div>
 </nav>
 
 <!-- ═══════════════ HEADER ═══════════════ -->
 <header class="res-head">
   <div class="wrap">
-    <div class="label">Resources</div>
     <h1 class="res-title">Documents &amp; References</h1>
     <p class="res-sub">A collection of papers, notes, study materials, and reference documents. Click any card to open the PDF in a new tab.</p>
   </div>
@@ -128,20 +77,19 @@ footer{background:var(--text);color:rgba(255,255,255,.42);padding:1.4rem 0;font-
 <div class="controls">
   <div class="wrap">
     <div class="search-box">
-      <span class="search-ico">🔍</span>
-      <input type="text" id="search" placeholder="Search resources by name or keyword…" autocomplete="off" />
+      <input type="text" id="search" placeholder="Search resources by name or keyword…" autocomplete="off" aria-label="Search resources" />
     </div>
     <div class="filters" id="filters"><!-- filter chips injected by JS --></div>
   </div>
 </div>
 
 <!-- ═══════════════ RESOURCE LIST ═══════════════ -->
-<main class="wrap" id="resList"><!-- cards injected by JS --></main>
+<main id="resList"><!-- cards injected by JS --></main>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <footer>
   <div class="wrap foot-in">
-    <span>© 2025 Nirakar Nepal</span>
+    <span>© 2026 Nirakar Nepal</span>
     <a href="index.html">← Back to Portfolio</a>
   </div>
 </footer>
@@ -523,15 +471,10 @@ const listEl    = document.getElementById('resList');
 const filtersEl = document.getElementById('filters');
 const searchEl  = document.getElementById('search');
 
-// Pick an icon based on category name (just a nice touch)
-function iconFor(cat){
-  const c = cat.toLowerCase();
-  if (c.includes('paper') || c.includes('research')) return '📄';
-  if (c.includes('gre') || c.includes('exam'))       return '🎓';
-  if (c.includes('note') || c.includes('study'))     return '📚';
-  if (c.includes('slide') || c.includes('present'))  return '📊';
-  return '📁';
-}
+// Colours per category: [light background, accent]. Used in order, then repeated.
+const COLOURS = [['#ebf1ec','#3f6b57'], ['#e9eef4','#4a6580'], ['#f4f0e6','#7d6330'], ['#f5ece8','#9a5f48']];
+const CATEGORIES = [...new Set(RESOURCES.map(r => r.category))];
+const colourFor = cat => { const [tint, tone] = COLOURS[CATEGORIES.indexOf(cat) % COLOURS.length]; return `--tint:${tint};--tone:${tone}`; };
 
 let activeFilter = 'All';
 
@@ -562,7 +505,7 @@ function render(){
   });
 
   if (!items.length){
-    listEl.innerHTML = '<div class="empty"><div class="empty-ico">🔍</div><p>No resources match your search.</p></div>';
+    listEl.innerHTML = '<div class="empty"><p>No resources match that search. Try a shorter word or choose All.</p></div>';
     return;
   }
 
@@ -571,12 +514,13 @@ function render(){
   items.forEach(r => { (groups[r.category] = groups[r.category] || []).push(r); });
 
   listEl.innerHTML = Object.entries(groups).map(([cat, arr]) => `
-    <section class="res-section">
+    <section class="res-section" style="${colourFor(cat)}">
+      <div class="wrap">
       <h2 class="cat-title">${cat} <span class="cat-count">${arr.length}</span></h2>
       <div class="res-grid">
         ${arr.map(r => `
           <a class="res-card" href="${r.file}" target="_blank" rel="noopener">
-            <div class="res-ico">${iconFor(r.category)}</div>
+            <div class="res-ico">PDF</div>
             <div class="res-body">
               <h3>${r.title}</h3>
               ${r.desc ? `<p>${r.desc}</p>` : ''}
@@ -587,6 +531,7 @@ function render(){
             </div>
           </a>
         `).join('')}
+      </div>
       </div>
     </section>
   `).join('');

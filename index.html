@@ -1,802 +1,649 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nirakar Nepal — Electrical Engineer</title>
-  <meta name="description" content="Portfolio of Nirakar Nepal, Electrical Engineering undergraduate specializing in Power Electronics, Renewable Energy Systems, and Energy Optimization." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nirakar Nepal | Power Systems Research</title>
+<meta name="description" content="Nirakar Nepal, incoming PhD student in Electrical Engineering at UC Riverside. Power distribution systems, distributed energy resources and power system optimization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<!--
+  HOW TO EDIT THIS PAGE
+  1. All text is plain HTML below. Change it directly.
+  2. Search for "★ ADD" to find where to copy a block (paper, role, degree, skill, award, certificate, photo).
+  3. Colours are the first lines of the style section.
+-->
 <style>
-/* =============================================================
-   NIRAKAR NEPAL — PORTFOLIO
-   Clean & Minimal · Electrical Engineering
-   ============================================================= */
-
-/* ── CSS VARIABLES ─────────────────────────────────────────── */
-:root {
-  --bg:         #F5F4F0;
-  --bg-alt:     #ECEAE4;
-  --surface:    #FFFFFF;
-  --border:     #DEDBD2;
-  --text:       #18171A;
-  --muted:      #74716B;
-  --accent:     #1B5E35;
-  --accent-lt:  #E8F2EC;
-  --nav-h:      64px;
-  --max-w:      1080px;
-  --r:          6px;
-  --r-lg:       14px;
-  --ease:       cubic-bezier(0.16,1,0.3,1);
-  --t:          0.3s cubic-bezier(0.16,1,0.3,1);
+:root{
+  /* ── COLOURS: change them here ── */
+  --paper:#fcfcfa; --ink:#22303a; --muted:#59666f; --rule:#d6d9d4;
+  --accent:#2f5f66;   /* links and highlights (deep teal) */
+  --blue:#4a6580;     /* venues and places (dusty blue) */
+  --clay:#9a5f48;     /* generators and best solutions */
+  --sage:#ebf1ec; --mist:#e9eef4; --sand:#f4f0e6; --blush:#f5ece8;   /* light backgrounds */
+  --shade:#f2f4f1;
+  --serif:'Source Serif 4',Georgia,serif; --sans:'Source Sans 3',system-ui,sans-serif;
 }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:400 1.07rem/1.65 var(--sans);background:var(--paper);color:var(--ink)}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2}
+h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:-.025em;line-height:1}
+h2{font-size:2.1rem}
+h3{font-size:1.3rem;font-weight:600}
 
-/* ── RESET ──────────────────────────────────────────────────── */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-ul{list-style:none}
-button{cursor:pointer;border:none;background:none;font-family:inherit}
+nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.name{font-family:var(--serif);font-size:1.2rem;color:var(--ink);text-decoration:none}
+#links{display:flex;gap:22px;list-style:none}
+#links a{color:var(--ink);text-decoration:none;font-size:.98rem}
+#links a:hover{text-decoration:underline}
+#menu{display:none;font:inherit;background:none;border:1px solid var(--rule);padding:4px 14px}
 
-/* ── UTILITY ────────────────────────────────────────────────── */
-.wrap{max-width:var(--max-w);margin:0 auto;padding:0 2rem}
-.sec{padding:5.5rem 0}
-.sec-alt{background:var(--bg-alt)}
-.label{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
-.title{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin-bottom:2.8rem}
+header{padding:64px 0 72px}
+.intro{display:grid;grid-template-columns:1fr 250px;gap:56px;align-items:center}
+.role{font:400 1.35rem/1.45 var(--serif);margin:20px 0 14px;max-width:40ch}
+.interests{max-width:68ch;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin-top:26px}
+.button{background:var(--ink);color:#fff;text-decoration:none;padding:9px 22px}
+.portrait{position:relative;aspect-ratio:4/5;background:var(--shade);display:grid;place-items:center;font:400 3.5rem var(--serif);color:#aaa79b;box-shadow:14px 14px 0 var(--shade),14px 14px 0 1px var(--rule)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.6rem;border-radius:var(--r);font-size:.88rem;font-weight:500;transition:var(--t);border:1.5px solid transparent;letter-spacing:.01em}
-.btn-g{background:var(--accent);color:#fff;border-color:var(--accent)}
-.btn-g:hover{background:#134227;transform:translateY(-1px);box-shadow:0 6px 20px rgba(27,94,53,.28)}
-.btn-o{background:transparent;color:var(--text);border-color:var(--border)}
-.btn-o:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+/* Optimization figure */
+.figure{margin-top:72px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0}
+.figure h2{font-size:1.6rem}
+.figure>p{max-width:78ch;color:var(--muted);margin-top:6px}
+.plots{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;margin-top:22px;align-items:start}
+.plots>div{min-width:0}
+.plots svg{width:100%;height:auto;display:block;background:var(--shade)}
+.plots text{font:15px var(--sans);fill:var(--muted)}
+.plots .tag{fill:var(--accent);font-weight:600}
+.cap{font-size:.92rem;color:var(--muted);margin-top:8px}
+.controls{display:flex;flex-wrap:wrap;gap:24px;align-items:end;margin-top:18px}
+.controls label{flex:1;min-width:240px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.controls button{font:inherit;background:none;border:1px solid var(--ink);padding:7px 20px;cursor:pointer}
+.results{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:20px}
+.results div{border-top:1px solid var(--rule);padding-top:8px;font-size:.92rem;color:var(--muted)}
+.results b{display:block;font:400 1.5rem var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
 
-/* ── NAVBAR ─────────────────────────────────────────────────── */
-#nav{
-  position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:200;
-  background:rgba(245,244,240,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s;
+/* Sections: heading on the left, content on the right */
+section{padding:72px 0;border-top:1px solid var(--rule)}
+/* background of each section */
+#research{background:var(--sage)}
+#education{background:var(--mist)}
+#skills{background:var(--sand)}
+#certificates{background:var(--blush)}
+header{background:linear-gradient(var(--mist),var(--paper) 420px)}
+.cols{display:grid;grid-template-columns:260px 1fr;gap:48px}
+.cols>div{min-width:0}
+.text p{max-width:68ch;margin-bottom:18px}
+
+.area h3{color:var(--accent)}
+.area{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:16px 0;border-top:1px solid var(--rule)}
+
+.pubs{counter-reset:pub}
+.pub{display:grid;grid-template-columns:48px 1fr;padding:0 0 36px}
+.pub::before{counter-increment:pub;content:counter(pub);font:600 1rem var(--serif);color:var(--accent);background:var(--sage);width:32px;height:32px;display:grid;place-items:center}
+.pub:nth-of-type(3n+2)::before{background:var(--mist);color:var(--blue)}
+.pub:nth-of-type(3n)::before{background:var(--sand);color:var(--clay)}
+.pub h3 a{color:var(--ink);text-decoration:none}
+.pub h3 a:hover{color:var(--accent)}
+.venue{font:italic 400 1rem var(--serif);color:var(--blue);margin:6px 0}
+.pub p{max-width:70ch}
+summary{cursor:pointer;color:var(--accent)}
+
+.entry{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:0 0 34px}
+.when{color:var(--muted);font-variant-numeric:tabular-nums}
+.where{color:var(--blue);margin-bottom:8px}
+.entry p{max-width:66ch}
+
+/* DER section: --tone follows the type of the selected issue */
+#der{--tone:#4a6580}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:.95rem;color:var(--muted);list-style:none}
+.legend li::before{content:'';display:inline-block;width:11px;height:11px;margin-right:8px;background:var(--c)}
+.issues{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.issues button{font:inherit;background:#fff;border:1px solid var(--rule);border-left:6px solid var(--c);padding:7px 14px;cursor:pointer}
+.issues button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.board{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--tone);padding:20px}
+#oneline{width:100%;height:auto}
+#oneline text{fill:var(--ink);font:16px var(--sans)}
+#oneline g{opacity:.7;transition:opacity .2s}
+#oneline g.hot{opacity:1}
+#oneline g.hot text{fill:var(--tone);font-weight:600}
+#oneline .halo{fill:var(--tone);fill-opacity:.12;stroke:var(--tone);stroke-width:1.5;stroke-dasharray:5 4;opacity:0}
+#oneline .hot .halo{opacity:1}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.facts>div{padding:16px 18px;background:var(--mist)}
+.facts>div:nth-child(2){background:var(--sand)}
+.facts>div:nth-child(3){background:var(--sage)}
+.facts h3{font-size:1.05rem;margin-bottom:4px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px}
+figure button{display:block;width:100%;border:1px solid var(--rule);padding:8px;background:#fff;cursor:pointer}
+.slot{position:relative;display:grid;place-items:center;aspect-ratio:4/3;background:var(--shade);color:var(--muted);font:italic 1rem var(--serif)}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{margin-top:8px;font-size:.95rem}
+dialog{margin:auto;border:0;padding:12px;max-width:92vw}
+dialog img{max-height:78vh}
+dialog::backdrop{background:rgba(20,22,24,.9)}
+dialog form{text-align:right;margin-bottom:8px}
+
+#contact{background:#2b474d;color:#fff}
+#contact a{color:#fff}
+.email{display:inline-block;font:400 clamp(1.3rem,3.6vw,2.4rem) var(--serif);margin:8px 0 20px;overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:24px}
+footer{background:#2b474d;color:#c3d2d3;padding:20px 0;border-top:1px solid #4a666b;font-size:.92rem}
+
+@media(max-width:900px){
+  #menu{display:block}
+  #links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--paper);flex-direction:column;gap:10px;padding:16px 28px;border-bottom:1px solid var(--rule)}
+  #links.open{display:flex}
+  .intro,.cols,.plots,.facts{grid-template-columns:1fr}
+  .portrait{width:200px;order:-1}
+  .cols{gap:28px}
+  .area,.entry{grid-template-columns:1fr;gap:4px}
+  .results{grid-template-columns:1fr 1fr}
+  .plots text{font-size:24px}
+  #oneline text{font-size:24px}
 }
-#nav.scrolled{border-bottom-color:var(--border);box-shadow:0 2px 20px rgba(0,0,0,.06)}
-.nav-in{max-width:var(--max-w);margin:0 auto;padding:0 2rem;height:100%;display:flex;align-items:center;justify-content:space-between}
-.nav-logo{font-family:'DM Serif Display',serif;font-size:1.35rem;color:var(--accent);letter-spacing:.04em}
-.nav-ul{display:flex;align-items:center;gap:.15rem}
-.nav-ul a{font-size:.83rem;color:var(--muted);padding:.38rem .7rem;border-radius:var(--r);transition:color .2s,background .2s}
-.nav-ul a:hover,.nav-ul a.act{color:var(--accent);background:var(--accent-lt)}
-.hamburger{display:none;flex-direction:column;gap:5px;padding:4px}
-.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:var(--t)}
-.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.hamburger.open span:nth-child(2){opacity:0}
-.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-
-/* ── HERO ────────────────────────────────────────────────────── */
-#hero{min-height:100vh;padding-top:var(--nav-h);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
-#hero::before{content:'';position:absolute;top:-5%;right:-5%;width:55%;height:75%;background:radial-gradient(ellipse at top right,rgba(27,94,53,.07) 0%,transparent 65%);pointer-events:none}
-.hero-in{max-width:var(--max-w);margin:0 auto;padding:4rem 2rem;display:grid;grid-template-columns:1fr 360px;align-items:center;gap:4rem}
-.hero-label{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:.9rem}
-.hero-name{font-family:'DM Serif Display',serif;font-size:clamp(3rem,6.5vw,5.2rem);line-height:1.05;margin-bottom:1.1rem}
-.hero-name em{font-style:italic;color:var(--accent)}
-.hero-sub{font-size:.97rem;color:var(--muted);margin-bottom:2.2rem;letter-spacing:.01em}
-.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2.4rem}
-.hero-socials{display:flex;gap:.85rem}
-.hero-socials a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--border);color:var(--muted);transition:var(--t)}
-.hero-socials a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-lt);transform:translateY(-2px)}
-.hero-socials svg{width:18px;height:18px;fill:currentColor;display:block}
-
-/* Photo */
-.photo-wrap{position:relative;display:flex;justify-content:center}
-.photo-deco{position:absolute;top:18px;right:-14px;width:100%;height:100%;border:2px solid var(--accent);border-radius:var(--r-lg);opacity:.2;pointer-events:none}
-.photo-box{position:relative;z-index:1;width:320px;height:390px;border-radius:var(--r-lg);overflow:hidden;background:var(--bg-alt);border:1px solid var(--border);display:flex;align-items:center;justify-content:center}
-.photo-box img{width:100%;height:100%;object-fit:cover;display:block}
-.photo-initials{font-family:'DM Serif Display',serif;font-size:5rem;color:var(--accent);opacity:.2;position:absolute;pointer-events:none;user-select:none}
-.photo-box.loaded .photo-initials{display:none}
-
-/* Scroll hint */
-.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;color:var(--muted);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;animation:bob 2.2s ease-in-out infinite}
-.scroll-line{width:1px;height:38px;background:linear-gradient(to bottom,var(--muted),transparent)}
-@keyframes bob{0%,100%{opacity:.4;transform:translateX(-50%) translateY(0)}50%{opacity:.9;transform:translateX(-50%) translateY(5px)}}
-
-/* ── ABOUT ───────────────────────────────────────────────────── */
-.about-grid{display:grid;grid-template-columns:1fr 268px;gap:4rem;align-items:start}
-.about-text p{font-size:1.02rem;color:var(--text);margin-bottom:1.2rem;line-height:1.82}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
-.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:1.4rem 1.1rem;text-align:center;transition:var(--t)}
-.stat:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(27,94,53,.1)}
-.stat-n{display:block;font-family:'DM Serif Display',serif;font-size:2.1rem;color:var(--accent);line-height:1}
-.stat-l{display:block;font-size:.73rem;color:var(--muted);margin-top:.35rem}
-
-/* ── TIMELINE (Education + Experience) ──────────────────────── */
-.timeline{padding-left:1.8rem;position:relative}
-.timeline::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;background:var(--border)}
-.tl-item{position:relative;margin-bottom:2.8rem}
-.tl-dot{position:absolute;left:-2.2rem;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg-alt);box-shadow:0 0 0 3px var(--accent-lt)}
-.tl-meta{font-size:.75rem;color:var(--accent);font-weight:600;letter-spacing:.05em;margin-bottom:.3rem}
-.tl-item h3{font-family:'DM Serif Display',serif;font-size:1.3rem;margin-bottom:.18rem}
-.tl-place{font-size:.88rem;color:var(--muted);margin-bottom:.5rem}
-.tl-item p:last-child{font-size:.93rem;line-height:1.72}
-
-/* ── SKILLS ─────────────────────────────────────────────────── */
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.3rem}
-.skill-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:1.6rem 1.4rem;transition:var(--t)}
-.skill-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 30px rgba(27,94,53,.11)}
-.skill-icon{font-size:1.7rem;margin-bottom:.9rem}
-.skill-card h4{font-family:'DM Serif Display',serif;font-size:1.08rem;margin-bottom:.4rem}
-.skill-card p{font-size:.85rem;color:var(--muted);line-height:1.6}
-
-/* ── PAPERS ─────────────────────────────────────────────────── */
-.papers-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.4rem}
-.paper-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:1.9rem;position:relative;overflow:hidden;transition:var(--t)}
-.paper-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--accent);transition:height .45s var(--ease)}
-.paper-card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 16px 40px rgba(27,94,53,.12)}
-.paper-card:hover::before{height:100%}
-.paper-num{font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem}
-.paper-card h3{font-family:'DM Serif Display',serif;font-size:1.1rem;line-height:1.38;margin-bottom:.7rem;transition:color .2s}
-.paper-card:hover h3{color:var(--accent)}
-.paper-desc{font-size:.855rem;color:var(--muted);line-height:1.65;margin-bottom:1.2rem}
-.paper-foot{display:flex;justify-content:space-between;align-items:center}
-.paper-journal{font-size:.78rem;color:var(--muted);font-style:italic}
-.paper-year{font-size:.78rem;font-weight:600;color:var(--accent)}
-.paper-arrow{font-size:.78rem;color:var(--accent);font-weight:500;opacity:0;transition:opacity .3s,transform .3s}
-.paper-card:hover .paper-arrow{opacity:1;transform:translateX(3px)}
-
-/* ── AWARDS ─────────────────────────────────────────────────── */
-.awards-list{display:flex;flex-direction:column;gap:1.3rem}
-.award-item{display:flex;gap:1.4rem;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:1.6rem;transition:var(--t)}
-.award-item:hover{border-color:var(--accent);box-shadow:0 8px 24px rgba(27,94,53,.1)}
-.award-ico{font-size:1.8rem;width:50px;height:50px;display:flex;align-items:center;justify-content:center;background:var(--accent-lt);border-radius:var(--r);flex-shrink:0}
-.award-body h3{font-family:'DM Serif Display',serif;font-size:1.2rem;margin-bottom:.2rem}
-.award-meta{font-size:.8rem;color:var(--accent);font-weight:500;margin-bottom:.45rem}
-.award-body p{font-size:.88rem;color:var(--muted);line-height:1.62}
-
-/* ── CERTIFICATES ────────────────────────────────────────────── */
-.certs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
-.cert-card{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--border);background:var(--surface);cursor:pointer;transition:var(--t)}
-.cert-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.1)}
-.cert-img{position:relative;aspect-ratio:4/3;background:var(--bg-alt);overflow:hidden;display:flex;align-items:center;justify-content:center}
-.cert-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
-.cert-card:hover .cert-img img{transform:scale(1.04)}
-/* Placeholder when no image */
-.cert-img-ph{font-size:3rem;color:var(--border)}
-.cert-ov{position:absolute;inset:0;background:rgba(27,94,53,.75);display:flex;align-items:center;justify-content:center;color:#fff;font-size:.85rem;font-weight:500;opacity:0;transition:opacity .3s}
-.cert-card:hover .cert-ov{opacity:1}
-.cert-info{padding:.9rem 1.1rem}
-.cert-info h4{font-size:.93rem;font-weight:500;margin-bottom:.2rem}
-.cert-info p{font-size:.78rem;color:var(--muted)}
-
-/* ── GALLERY ─────────────────────────────────────────────────── */
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
-.gal-item{position:relative;aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;cursor:pointer;background:var(--bg-alt);border:2px dashed var(--border)}
-.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
-.gal-item:hover img{transform:scale(1.06)}
-.gal-cap{position:absolute;bottom:0;left:0;right:0;padding:.85rem 1rem;background:linear-gradient(to top,rgba(0,0,0,.68),transparent);color:#fff;font-size:.8rem;opacity:0;transform:translateY(6px);transition:var(--t)}
-.gal-item:hover .gal-cap{opacity:1;transform:translateY(0)}
-/* Empty placeholder state */
-.gal-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;color:var(--muted);font-size:.8rem;pointer-events:none}
-.gal-ph-icon{font-size:2rem;opacity:.4}
-
-/* Lightbox */
-.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:300;align-items:center;justify-content:center}
-.lb.open{display:flex}
-.lb-content{max-width:90vw;max-height:85vh;text-align:center}
-.lb-content img{max-width:100%;max-height:78vh;border-radius:var(--r);object-fit:contain}
-.lb-content p{color:rgba(255,255,255,.65);margin-top:.7rem;font-size:.85rem}
-.lb-btn{position:absolute;background:rgba(255,255,255,.12);border:none;color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.3rem;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
-.lb-btn:hover{background:rgba(255,255,255,.25)}
-#lb-close{top:1.4rem;right:1.4rem}
-#lb-prev{left:1.4rem;top:50%;transform:translateY(-50%);font-size:1.7rem}
-#lb-next{right:1.4rem;top:50%;transform:translateY(-50%);font-size:1.7rem}
-
-/* ── CONTACT ─────────────────────────────────────────────────── */
-.contact-grid{display:grid;grid-template-columns:1fr 340px;gap:4rem;align-items:start}
-.contact-text p{font-size:1.02rem;line-height:1.82;margin-bottom:2rem}
-.contact-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.9rem;font-size:.93rem}
-.contact-ico{width:36px;height:36px;background:var(--accent-lt);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.88rem;flex-shrink:0}
-.contact-row a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.social-chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
-.chip{padding:.38rem .95rem;border:1.5px solid var(--border);border-radius:100px;font-size:.83rem;color:var(--muted);transition:var(--t)}
-.chip:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-lt)}
-.contact-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:2.2rem}
-.contact-card-lbl{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
-.open-to{display:flex;flex-direction:column;gap:.55rem}
-.open-to li{display:flex;align-items:center;gap:.6rem;font-size:.93rem}
-.open-to li::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}
-
-/* ── FOOTER ─────────────────────────────────────────────────── */
-footer{background:var(--text);color:rgba(255,255,255,.42);padding:1.4rem 0;font-size:.78rem}
-.foot-in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
-.foot-top{color:rgba(255,255,255,.42);transition:color .2s}
-.foot-top:hover{color:#fff}
-
-/* ── REVEAL ANIMATION ────────────────────────────────────────── */
-.rev{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
-.rev.on{opacity:1;transform:translateY(0)}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
-
-/* ── RESPONSIVE ──────────────────────────────────────────────── */
-@media(max-width:880px){
-  .hero-in{grid-template-columns:1fr;text-align:center}
-  .photo-wrap{display:none}
-  .hero-btns,.hero-socials{justify-content:center}
-  .about-grid{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(4,1fr)}
-  .contact-grid{grid-template-columns:1fr}
-}
-@media(max-width:700px){
-  .nav-ul{display:none;position:absolute;top:var(--nav-h);left:0;right:0;background:var(--bg);flex-direction:column;padding:1rem;gap:.2rem;border-bottom:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.08)}
-  .nav-ul.open{display:flex}
-  .nav-ul a{padding:.6rem .9rem;width:100%;border-radius:var(--r)}
-  .hamburger{display:flex}
-  .sec{padding:4rem 0}
-  .stats{grid-template-columns:1fr 1fr}
-}
-@media(max-width:460px){
-  .hero-name{font-size:2.8rem}
-  .hero-btns{flex-direction:column}
-  .hero-btns .btn{width:100%;justify-content:center}
-  .papers-grid,.skills-grid,.certs-grid{grid-template-columns:1fr}
-}
+@media(max-width:520px){.pub{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<!-- ══════════════════════════════════════════════════
-     NAVBAR
-     ══════════════════════════════════════════════════ -->
-<nav id="nav">
-  <div class="nav-in">
-    <a class="nav-logo" href="#hero">NN</a>
-    <button class="hamburger" id="ham" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-ul" id="navUl">
-      <li><a href="#about">About</a></li>
+<nav>
+  <div class="wrap bar">
+    <a class="name" href="#top">Nirakar Nepal</a>
+    <button id="menu" aria-expanded="false">Menu</button>
+    <ul id="links">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#der">DER studies</a></li>
       <li><a href="#education">Education</a></li>
-      <li><a href="#papers">Papers</a></li>
-      <li><a href="resources.html" target="_blank" rel="noopener">Resources</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>   
       <li><a href="#awards">Awards</a></li>
-      <li><a href="#certificates">Certificates</a></li>
       <li><a href="#gallery">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ══════════════════════════════════════════════════
-     HERO
-     ══════════════════════════════════════════════════ -->
-<section id="hero">
-  <div class="hero-in">
-    <div class="hero-text">
-      <p class="hero-label">Electrical Engineer</p>
-      <h1 class="hero-name">Nirakar<br><em>Nepal</em></h1>
-      <p class="hero-sub">Optimization · Renewable Energy Systems · Power Electronics </p>
-      <div class="hero-btns">
-        <!-- ★ REPLACE: rename your CV file to cv.pdf and put it in assets/documents/ -->
-        <a href="assets/documents/cv.pdf" download class="btn btn-g">⬇ Download CV</a>
-        <a href="#contact" class="btn btn-o">Get in Touch</a>
-      </div>
-      <div class="hero-socials">
-        <!-- ★ UPDATE: Replace YOUR-LINKEDIN / YOUR-ORCID / YOUR-INSTAGRAM with your actual URLs -->
-        <a href="https://www.linkedin.com/in/nirakar-nepal" target="_blank" rel="noopener" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
-        </a>
-        <a href="https://scholar.google.com/citations?user=3oTaODkAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar">
-          <svg viewBox="0 0 24 24">
-          <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.2L4.6 12.16V15c0 1.66 3.31 3 7.4 3s7.4-1.34 7.4-3v-2.84L12 16.2z"/>
-         </svg>
-        </a>
-        <a href="https://orcid.org/0009-0002-7123-742X "target="_blank" rel="noopener" title="ORCID">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-.98 4.992a.875.875 0 1 1 0 1.75.875.875 0 0 1 0-1.75zM9.54 9.107h1.463v6.787H9.54V9.107zm2.86 0h3.12c2.972 0 4.043 2.13 4.043 3.393 0 1.796-1.394 3.394-4.043 3.394h-3.12V9.107zm1.463 1.25v4.035h1.534c1.534 0 2.58-.892 2.58-2.017 0-1.125-1.046-2.018-2.58-2.018H13.863z"/></svg>
-        </a>
-        <a href="https://www.instagram.com/nirakar.14" target="_blank" rel="noopener" title="Instagram">
-          <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
-        </a>
-      </div>
-    </div>
-
-    <div class="photo-wrap">
-      <div class="photo-deco"></div>
-      <div class="photo-box" id="photoBox">
-        <!-- ★ REPLACE: Add your photo named profile.jpg in assets/images/ -->
-        <img src="assets/images/profile.JPG" alt="Nirakar Nepal" id="profileImg" />
-        <div class="photo-initials" id="photoInitials">NN</div>
-      </div>
-    </div>
-  </div>
-  <div class="scroll-hint">
-    <span>scroll</span>
-    <div class="scroll-line"></div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════
-     ABOUT
-     ══════════════════════════════════════════════════ -->
-<section id="about" class="sec">
+<!-- ═════════════ TOP: NAME AND PHOTO ═════════════ -->
+<header id="top">
   <div class="wrap">
-    <div class="label rev">01 / About</div>
-    <h2 class="title rev">Who I Am</h2>
-    <div class="about-grid">
-      <div class="about-text rev">
-        <!-- ★ UPDATE: Edit this paragraph if you want to change your bio -->
-        <p>I am an Electrical Engineering graduate at Pulchowk Campus, Institute of Engineering, Tribhuvan University, specializing in Power Electronics, Renewable Energy Systems, and Energy Optimization.</p>
-        <p>My focus is on modeling, simulation, and hardware-software integration to analyze and optimize converter designs, battery energy storage, and grid-interfaced renewable systems. Using dynamic system modeling, control strategies, and AI-driven optimization, I investigate ways to enhance grid resilience, efficiency, and stability in high-renewable-penetration networks.</p>
-        <p>By bridging theoretical models with practical simulation and experimentation, I aim to contribute to seamless, efficient, and scalable renewable energy integration in modern power systems.</p>
-        
+    <div class="intro">
+      <div>
+        <h1>Nirakar Nepal</h1>
+        <p class="role">Incoming PhD student in Electrical Engineering at the University of California, Riverside</p>
+        <p class="interests">My research interests include power distribution systems, distributed energy resources, grid modernization, power system optimization, and AI and data analytics for power systems.</p>
+        <div class="actions">
+          <a class="button" href="assets/documents/cv.pdf" download>Download CV</a>
+          <a href="https://scholar.google.com/citations?user=3oTaODkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://orcid.org/0009-0002-7123-742X" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://www.linkedin.com/in/nirakar-nepal" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
       </div>
-      <div class="stats">
-        <!-- ★ UPDATE: Change numbers/labels to match your real stats -->
-        <div class="stat rev d1"><span class="stat-n">3</span><span class="stat-l">Research Papers</span></div>
-        <div class="stat rev d2"><span class="stat-n">2+</span><span class="stat-l">Years Leadership</span></div>
-        <div class="stat rev d3"><span class="stat-n">5+</span><span class="stat-l">Technical Skills</span></div>
-        <div class="stat rev d4"><span class="stat-n">IOE</span><span class="stat-l">Full Scholar</span></div>
+      <!-- ★ YOUR PHOTO: save it as assets/images/profile.JPG -->
+      <div class="portrait">NN<img src="assets/images/profile.JPG" alt="Nirakar Nepal" onerror="this.remove()"></div>
+    </div>
+
+    <!-- ═════════════ LIVE OPTIMIZATION FIGURE ═════════════ -->
+    <div class="figure">
+      <h2>Where should distributed generation go, and how much?</h2>
+      <p>A genetic algorithm (NSGA-II) is solving this now, in your browser. It places three generators on the IEEE 33-bus test feeder, trading installed capacity against power lost in the lines.</p>
+      <div class="plots">
+        <div>
+          <svg id="net" viewBox="0 0 760 430" role="img" aria-label="IEEE 33-bus feeder with the selected generator locations"></svg>
+          <p class="cap">The feeder. Thicker lines lose more power. Clay-coloured circles are generators, sized by output.</p>
+        </div>
+        <div>
+          <svg id="front" viewBox="0 0 500 430" role="img" aria-label="Pareto front of line losses against installed capacity"></svg>
+          <p class="cap" id="status" aria-live="off"></p>
+        </div>
       </div>
+      <div class="controls">
+        <label for="pick">Move along the best trade-offs, from less capacity to more
+          <input id="pick" type="range" min="0" max="100" value="70"></label>
+        <button id="rerun">Solve again</button>
+      </div>
+      <div class="results">
+        <div>Line losses<b id="r-loss"></b></div>
+        <div>Loss reduction<b id="r-red"></b></div>
+        <div>Lowest bus voltage<b id="r-v"></b></div>
+        <div>Generators (bus: MW)<b id="r-sites"></b></div>
+      </div>
+      <p class="cap">Standard Baran and Wu test data, generators at unity power factor, one load level. A demonstration, not results from my papers.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ═════════════ RESEARCH ═════════════ -->
+<section id="research">
+  <div class="wrap cols">
+    <h2>Research</h2>
+    <div>
+      <div class="text">
+        <p>I am an electrical engineering graduate of Pulchowk Campus, Institute of Engineering, Tribhuvan University. From January 2027 I will pursue a PhD in Electrical Engineering at UC Riverside.</p>
+        <p>I am interested in how distribution grids should be planned and operated as they take on more distributed energy resources. My work so far combines physics-based simulation with optimization and machine learning.</p>
+      </div>
+      <!-- ★ ADD A RESEARCH AREA: copy one "area" block -->
+      <div class="area"><h3>Power distribution systems</h3><p>Voltage regulation, power flow and protection in medium and low voltage networks.</p></div>
+      <div class="area"><h3>Distributed energy resources</h3><p>Siting, sizing and interconnection of solar generation and battery storage.</p></div>
+      <div class="area"><h3>Grid modernization</h3><p>Coordinated control that helps existing feeders host new resources reliably.</p></div>
+      <div class="area"><h3>Power system optimization</h3><p>Multi-objective and robust methods for planning under real operating constraints.</p></div>
+      <div class="area"><h3>AI and data analytics</h3><p>Learning from measured grid data, such as predicting harmonics with neural networks.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     EDUCATION
-     ══════════════════════════════════════════════════ -->
-<section id="education" class="sec sec-alt">
+<!-- ═════════════ PUBLICATIONS ═════════════ -->
+<section id="publications">
+  <div class="wrap cols">
+    <h2>Publications</h2>
+    <div class="pubs">
+      <!-- ★ ADD A PAPER: copy from <article class="pub"> to </article>, paste, and edit.
+           Numbering is automatic. -->
+
+      <article class="pub">
+        <div>
+          <h3><a href="https://www.sciencedirect.com/science/article/pii/S2590174526004162" target="_blank" rel="noopener">Physics-Based Screening and Robust Multi-Objective Optimization of Distributed Energy Resource Architectures for LV Microgrids</a></h3>
+          <p class="venue">Energy Conversion and Management: X (Elsevier), 2026</p>
+          <details><summary>Summary</summary>
+            <p>This paper develops a two-stage optimization framework for planning distributed energy resources in low-voltage microgrids. Multiple DER architectures are screened using physics-based time-series load-flow simulation and Grey Relational Analysis. The best candidates are then refined using robust multi-objective NSGA-II optimization to minimize grid-import energy and total annual cost while satisfying worst-case voltage and operational constraints.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div>
+          <h3><a href="https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/ses2.70043" target="_blank" rel="noopener">Co-Optimisation of Battery Energy Storage Systems for Voltage Regulation and Reverse Power Flow Control in PV-Enriched Low Voltage Distribution Network</a></h3>
+          <p class="venue">IET Smart Energy Systems, 2026</p>
+          <details><summary>Summary</summary>
+            <p>This paper presents a coordinated optimization framework for deploying BESS in PV-rich low-voltage distribution networks. A hybrid GA–PSO method optimizes BESS placement and sizing for voltage regulation and reverse power flow reduction, while dynamic consensus control coordinates the batteries during operation. Four optimally placed units can maintain voltages within 0.95–1.05 pu, reduce reverse power flow, and balance battery use.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div>
+          <h3><a href="https://nepjol.info/index.php/jsce/article/download/91444/69967" target="_blank" rel="noopener">An Artificial Neural Network–Based Approach for Harmonic Components Prediction in Grid-Connected PV Systems</a></h3>
+          <p class="venue">IEEE International Conference on Role of Energy for Sustainable Social Development. Journal of Science and Engineering, Special Issue, 12(2), 2026</p>
+          <details><summary>Summary</summary>
+            <p>This paper proposes a lightweight ANN model for predicting harmonic distortion in grid-connected PV systems. Using only solar irradiance and ambient temperature, it predicts THD and selected harmonic components from measured data of a 6.4 kW system, with about 83% prediction accuracy.</p>
+          </details>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ DER INTERCONNECTION ═════════════ -->
+<section id="der">
   <div class="wrap">
-    <div class="label rev">02 / Education</div>
-    <h2 class="title rev">Academic Background</h2>
-    <div class="timeline">
-
-      <!-- ★ ADD MORE: Copy this .tl-item block to add another degree/institution -->
-      <div class="tl-item rev">
-        <div class="tl-dot"></div>
-        <div class="tl-meta">2022 — 2026</div>
-        <h3>Bachelor of Engineering — Electrical Engineering</h3>
-        <p class="tl-place">Pulchowk Campus, Institute of Engineering (IOE), Tribhuvan University</p>
-        <p>Specializing in Power Electronics, Renewable Energy Systems, and Energy Optimization. Recipient of the IOE Full Scholarship for outstanding academic achievement.</p>
-      </div>
-      <div class="tl-item rev">
-        <div class="tl-dot"></div>
-        <div class="tl-meta">2019 — 2021</div>
-        <h3>Intermediate Studies</h3>
-        <p class="tl-place">Global School of Science</p>
-        <p>Secured A+ Grade</p>
-      </div>
-
+    <h2>What can go wrong when 5 MW of solar joins a feeder?</h2>
+    <ul class="legend">
+      <li style="--c:#4a6580">Voltage</li>
+      <li style="--c:#8a6d2f">Thermal loading</li>
+      <li style="--c:#76587a">Power quality</li>
+      <li style="--c:#9a5f48">Protection and safety</li>
+    </ul>
+    <div class="issues" id="issues"></div>
+    <div class="board">
+    <svg id="oneline" viewBox="0 0 800 305" role="img" aria-label="One-line diagram of a solar and battery plant on a distribution feeder">
+      <g data-part="sub" fill="none" stroke="#4a6580" stroke-width="2.5"><rect class="halo" x="14" y="50" width="98" height="94" fill-opacity=".12"/><circle cx="48" cy="80" r="22"/><circle cx="76" cy="80" r="22"/><text x="20" y="135" stroke="none">Substation</text></g>
+      <g data-part="breaker" fill="none" stroke="#9a5f48" stroke-width="2.5"><rect class="halo" x="112" y="34" width="84" height="72" fill-opacity=".12"/><path d="M98 80H135M165 80H200"/><rect x="135" y="65" width="30" height="30"/><text x="122" y="52" stroke="none">Breaker</text></g>
+      <g data-part="recloser" fill="none" stroke="#9a5f48" stroke-width="2.5"><rect class="halo" x="190" y="16" width="70" height="95" fill-opacity=".12"/><circle cx="225" cy="80" r="25"/><text x="219" y="86" stroke="none">R</text><text x="195" y="36" stroke="none">Recloser</text></g>
+      <g data-part="line" fill="none" stroke="#2f5f66" stroke-width="4"><rect class="halo" x="262" y="42" width="140" height="50" fill-opacity=".12"/><path d="M250 80H520"/><text x="320" y="62" stroke="none">Feeder line</text></g>
+      <g data-part="load" fill="none" stroke="#76587a" stroke-width="2.5"><rect class="halo" x="590" y="66" width="140" height="112" fill-opacity=".12"/><path d="M520 80H700M700 80V135M688 123L700 140L712 123M620 80V135M608 123L620 140L632 123"/><text x="610" y="170" stroke="none">Customer loads</text></g>
+      <g data-part="pcc" fill="#2f5f66" stroke="#2f5f66" stroke-width="2.5"><rect class="halo" x="406" y="66" width="185" height="58" fill-opacity=".12"/><circle cx="420" cy="80" r="7"/><path d="M420 80V135"/><text x="434" y="115" stroke="none">Point of connection</text></g>
+      <g data-part="xfmr" fill="none" stroke="#4a6580" stroke-width="2.5"><rect class="halo" x="392" y="130" width="155" height="72" fill-opacity=".12"/><circle cx="420" cy="154" r="19"/><circle cx="420" cy="178" r="19"/><text x="450" y="172" stroke="none">Transformer</text></g>
+      <g data-part="plant" fill="none" stroke="#8a6d2f" stroke-width="2.5"><rect class="halo" x="288" y="214" width="250" height="92" fill-opacity=".12"/><path d="M420 197V225M345 225H495M345 225V240M495 225V240M310 240H380L370 275H300ZM340 240L330 275M305 258H375"/><rect x="465" y="240" width="60" height="35"/><path d="M475 258H489M482 251V265M501 258H515"/><text x="300" y="300" stroke="none">Solar PV</text><text x="468" y="300" stroke="none">Battery</text></g>
+    </svg>
     </div>
+    <div class="facts" aria-live="polite">
+      <div><h3>What happens</h3><p id="f-what"></p></div>
+      <div><h3>How it is checked</h3><p id="f-check"></p></div>
+      <div><h3>Possible fix</h3><p id="f-fix"></p></div>
+    </div>
+    <p class="cap">A general illustration of interconnection studies done with tools such as CYME and ASPEN. Criteria differ between utilities. It is not a real feeder or project.</p>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     PAPERS
-     ══════════════════════════════════════════════════ -->
-<section id="papers" class="sec">
-  <div class="wrap">
-    <div class="label rev">03 / Research</div>
-    <h2 class="title rev">Papers &amp; Publications</h2>
-    <div class="papers-grid">
-
-      <!-- ★ UPDATE: Fill in your real paper titles, descriptions, journal names, years, and links -->
-      <!-- ★ ADD MORE: Copy a .paper-card block for each additional paper -->
-
-       <a href="https://www.sciencedirect.com/science/article/pii/S2590174526004162" target="_blank" rel="noopener" class="paper-card rev d3">
-        <div class="paper-num">Paper 01</div>
-        <h3>Physics-Based Screening and Robust Multi-Objective Optimization of Distributed Energy Resource Architectures for LV Microgrids</h3>
-        <p class="paper-desc">This paper develops a two-stage optimization framework for planning distributed energy resources in low-voltage microgrids. First, multiple DER architectures are screened using physics-based time-series load-flow simulation and Grey Relational Analysis. Then, the best candidates are refined using robust multi-objective NSGA-II optimization to minimize grid-import energy and total annual cost while satisfying worst-case voltage and operational constraints.</p>
-        <div class="paper-foot">
-          <span class="paper-journal">Energy Conversion and Management: X (Elseiver)</span>
-          <span class="paper-year">2026</span>
-        </div>
-        <div style="margin-top:.75rem"><span class="paper-arrow">Read Paper →</span></div>
-      </a>
-      <a href="https://nepjol.info/index.php/jsce/article/download/91444/69967" target="_blank" rel="noopener" class="paper-card rev d1">
-        <div class="paper-num">Paper 02</div>
-        <h3>An Artificial Neural Network–Based Approach for Harmonic Components Prediction in Grid-Connected PV Systems</h3>
-        <p class="paper-desc">This paper proposes a lightweight ANN-based model for predicting harmonic distortion in grid-connected PV systems. Using only solar irradiance and ambient temperature as inputs, the model predicts THD and selected harmonic components from measured data of a 6.4 kW rooftop PV system. The ANN achieved about 83% prediction accuracy, showing that simple environmental inputs can support fast harmonic estimation for real-time monitoring and adaptive active filter control.</p>
-        <div class="paper-foot">
-          <span class="paper-journal">IEEE International Conference on Role of Energy for Sustainable Social Development. Journal of Science and Engineering (JScE), Special Issue (Vol. 12, No. 2)</span>
-          <span class="paper-year">2026</span>
-        </div>
-        <div style="margin-top:.75rem"><span class="paper-arrow">Read Paper →</span></div>
-      </a>
-
-      <a href="https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/ses2.70043" target="_blank" rel="noopener" class="paper-card rev d2">
-        <div class="paper-num">Paper 03</div>
-        <h3>Co-Optimization of Battery Energy Storage Systems for Voltage Regulation and Reverse Power Flow Control in PV-Enriched LV Distribution Network</h3>
-        <p class="paper-desc">This paper presents a coordinated optimization framework for deploying BESS in PV-rich low-voltage distribution networks. A hybrid GA–PSO method is used to optimize BESS placement and sizing for voltage regulation and reverse power flow reduction, while dynamic consensus control coordinates the distributed batteries during operation. Results show that four optimally placed BESS units can maintain voltages within 0.95–1.05 pu, reduce reverse power flow, and ensure balanced battery utilization.</p>
-        <div class="paper-foot">
-          <span class="paper-journal">IET Smart Energy Systems (Under Review)</span>
-          <span class="paper-year">2026</span>
-        </div>
-        <div style="margin-top:.75rem"><span class="paper-arrow">Read Paper →</span></div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════════════
-     EXPERIENCE
-     ══════════════════════════════════════════════════ -->
-<section id="experience" class="sec sec-alt">
-  <div class="wrap">
-    <div class="label rev">04 / Experience</div>
-    <h2 class="title rev">Leadership &amp; Roles</h2>
-    <div class="timeline">
-
-      <!-- ★ UPDATE: Replace dates with your exact real dates -->
-      <!-- ★ ADD MORE: Copy a .tl-item block to add another role -->
-       <div class="tl-item rev">
-        <div class="tl-dot"></div>
-        <div class="tl-meta">2026 June — 2026 December</div><!-- ★ UPDATE DATE -->
-        <h3>Electrical Engineering Trainee</h3>
-        <p class="tl-place">K&A Power</p>
-        <p>Led planning work in power system studies, focused on DER interconnection for National Grid, New York utility. On projects of around 5 MW, ran CESIR studies in CYME, covering voltage violations (overvoltage, undervoltage), overloading, and long-term dynamics. Handled protection and coordination in ASPEN, including ground fault detection, overvoltage, equipment and withstand ratings, and recloser coordination, along with flicker analysis.</p>
+<!-- ═════════════ EDUCATION ═════════════ -->
+<section id="education">
+  <div class="wrap cols">
+    <h2>Education</h2>
+    <div>
+      <!-- ★ ADD A DEGREE: copy one "entry" block -->
+      <div class="entry">
+        <div class="when">From January 2027</div>
+        <div><h3>PhD in Electrical Engineering</h3><p class="where">University of California, Riverside</p></div>
       </div>
-
-      <div class="tl-item rev">
-        <div class="tl-dot"></div>
-        <div class="tl-meta">2024 — 2025</div><!-- ★ UPDATE DATE -->
-        <h3>President</h3>
-        <p class="tl-place">Electrical Club, Pulchowk Campus, IOE</p>
-        <p>Led the Electrical Club, organizing technical workshops, seminars, and hands-on project events. Coordinated with faculty and industry professionals to bridge academic and practical engineering knowledge for student members.</p>
+      <div class="entry">
+        <div class="when">2022 to 2026</div>
+        <div><h3>Bachelor of Engineering, Electrical Engineering</h3><p class="where">Pulchowk Campus, Institute of Engineering, Tribhuvan University</p><p>Recipient of the IOE Full Scholarship.</p></div>
       </div>
-
-      <div class="tl-item rev">
-        <div class="tl-dot"></div>
-        <div class="tl-meta">2022 — 2023</div><!-- ★ UPDATE DATE -->
-        <h3>Editor</h3>
-        <p class="tl-place">The Zerone Magazine, Pulchowk Campus</p>
-        <p>Served as editor for The Zerone, the official technical magazine of Pulchowk Campus. Curated and reviewed technical articles, research summaries, and student contributions across all engineering disciplines.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-
-
-<!-- ══════════════════════════════════════════════════
-     SKILLS
-     ══════════════════════════════════════════════════ -->
-<section id="skills" class="sec">
-  <div class="wrap">
-    <div class="label rev">05 / Skills</div>
-    <h2 class="title rev">Technical Skills</h2>
-    <div class="skills-grid">
-
-      <!-- ★ ADD MORE: Copy a .skill-card block and update the emoji, name, and description -->
-      <div class="skill-card rev d1">
-        <div class="skill-icon">⚡</div>
-        <h4>MATLAB / Simulink</h4>
-        <p>Dynamic system modeling, power system simulation, control system design and analysis</p>
-      </div>
-      <div class="skill-card rev d2">
-        <div class="skill-icon">🐍</div>
-        <h4>Python</h4>
-        <p>AI-driven optimization, data analysis, automation scripting and numerical methods</p>
-      </div>
-      <div class="skill-card rev d3">
-        <div class="skill-icon">📐</div>
-        <h4>AutoCAD</h4>
-        <p>Electrical drafting, schematic design, technical drawing and documentation</p>
-      </div>
-      <div class="skill-card rev d1">
-        <div class="skill-icon">🔌</div>
-        <h4>CYME</h4>
-        <p>Power system stability analysis, load flow studies and fault analysis</p>
-      </div>
-      <div class="skill-card rev d2">
-        <div class="skill-icon">🧪</div>
-        <h4>COMSOL Multiphysics</h4>
-        <p>Finite element analysis, electromagnetic simulation and thermal modeling</p>
-      </div>
-      <div class="skill-card rev d3">
-        <div class="skill-icon">🔋</div>
-        <h4>Power Electronics</h4>
-        <p>Converter design, battery energy storage systems and hardware-software integration</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════
-     AWARDS
-     ══════════════════════════════════════════════════ -->
-<section id="awards" class="sec sec-alt">
-  <div class="wrap">
-    <div class="label rev">06 / Honors</div>
-    <h2 class="title rev">Awards &amp; Honors</h2>
-    <div class="awards-list">
-
-      <!-- ★ UPDATE: Fill in real award details — issuing body, year, description -->
-      <!-- ★ ADD MORE: Copy an .award-item block for each new award -->
-      <div class="award-item rev">
-        <div class="award-ico">📄</div>
-        <div class="award-body">
-          <h3>Best Paper Award</h3>
-          <p class="award-meta">IEEE International Conference on Role of Energy for Sustainable Social Development · 2025</p><!-- ★ UPDATE -->
-          <p>Received the Outstanding Paper Award for research contribution presented at the IEEE International Conference. Recognized for innovation, technical depth, and practical relevance in advancing sustainable energy solutions.</p>
-        </div>
-      </div>
-
-      <div class="award-item rev">
-        <div class="award-ico">🏆</div>
-        <div class="award-body">
-          <h3>IOE Full Scholarship</h3>
-          <p class="award-meta">Institute of Engineering, Tribhuvan University · 2022</p><!-- ★ UPDATE -->
-          <p>Full Scholarship for undergraduate studies under the Bachelor in Electrical Engineering (BEL) program of Institute of Engineering (IOE), Nepa</p>
-        </div>
-      </div>
-
-      <div class="award-item rev">
-        <div class="award-ico">🏆</div>
-        <div class="award-body">
-          <h3>Winner of Energy Hacakthon 8.0 · 2025</h3>
-          <p class="award-meta">LOCUS</p><!-- ★ UPDATE -->
-          <p>Designed and presented a practical solution to improve energy efficiency, addressing sustainability and real-world applicability</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════════════
-     CERTIFICATES
-     ══════════════════════════════════════════════════ -->
-<section id="certificates" class="sec">
-  <div class="wrap">
-    <div class="label rev">07 / Certificates</div>
-    <h2 class="title rev">Certifications</h2>
-    <div class="certs-grid">
-
-      <!-- ★ ADD MORE: Copy a .cert-card block for each certificate -->
-      <!-- ★ UPDATE: Replace src with assets/images/cert-1.jpg etc., update name and issuer -->
-      <div class="cert-card rev d1" onclick="openCert('assets/images/cert-1.jpg')">
-        <div class="cert-img">
-          <img src="assets/images/cert-1.jpg" alt="Certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-          <div class="cert-img-ph" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;">📜</div>
-          <div class="cert-ov">View Certificate</div>
-        </div>
-        <div class="cert-info">
-          <h4>Certificate Name</h4><!-- ★ UPDATE -->
-          <p>Issuing Organization · Year</p><!-- ★ UPDATE -->
-        </div>
-      </div>
-
-      <div class="cert-card rev d2" onclick="openCert('assets/images/cert-2.jpg')">
-        <div class="cert-img">
-          <img src="assets/images/cert-2.jpg" alt="Certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-          <div class="cert-img-ph" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;">📜</div>
-          <div class="cert-ov">View Certificate</div>
-        </div>
-        <div class="cert-info">
-          <h4>Certificate Name</h4><!-- ★ UPDATE -->
-          <p>Issuing Organization · Year</p><!-- ★ UPDATE -->
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════
-     GALLERY
-     ══════════════════════════════════════════════════ -->
-<section id="gallery" class="sec sec-alt">
-  <div class="wrap">
-    <div class="label rev">08 / Gallery</div>
-    <h2 class="title rev">Photo Gallery</h2>
-    <div class="gallery-grid" id="galleryGrid">
-
-      <!-- ★ ADD MORE: Copy a .gal-item block for each photo -->
-      <!-- ★ UPDATE: Replace src with assets/images/photo-1.jpg etc., and update the caption text -->
-      <div class="gal-item rev d1">
-        <img src="assets/images/photo-1.jpg" alt="Gallery" onerror="this.style.display='none'" />
-        <div class="gal-cap">Your photo caption goes here</div><!-- ★ UPDATE -->
-      </div>
-      <div class="gal-item rev d2">
-        <img src="assets/images/photo-2.jpg" alt="Gallery" onerror="this.style.display='none'" />
-        <div class="gal-cap">Your photo caption goes here</div><!-- ★ UPDATE -->
-      </div>
-      <div class="gal-item rev d3">
-        <img src="assets/images/photo-3.jpg" alt="Gallery" onerror="this.style.display='none'" />
-        <div class="gal-cap">Your photo caption goes here</div><!-- ★ UPDATE -->
-      </div>
-      <div class="gal-item rev d4">
-        <img src="assets/images/photo-4.jpg" alt="Gallery" onerror="this.style.display='none'" />
-        <div class="gal-cap">Your photo caption goes here</div><!-- ★ UPDATE -->
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Lightbox -->
-  <div class="lb" id="lb">
-    <button class="lb-btn" id="lb-close">✕</button>
-    <button class="lb-btn" id="lb-prev">‹</button>
-    <div class="lb-content">
-      <img id="lb-img" src="" alt="" />
-      <p id="lb-cap"></p>
-    </div>
-    <button class="lb-btn" id="lb-next">›</button>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════
-     CONTACT
-     ══════════════════════════════════════════════════ -->
-<section id="contact" class="sec">
-  <div class="wrap">
-    <div class="label rev">09 / Contact</div>
-    <h2 class="title rev">Get in Touch</h2>
-    <div class="contact-grid">
-      <div class="contact-text rev">
-        <p>Whether you want to discuss research collaboration, have questions about my work, or simply want to connect — I'd love to hear from you.</p>
-        <div class="contact-row">
-          <div class="contact-ico">✉</div>
-          <!-- ★ UPDATE: Replace with your real email address -->
-          <a href="mailto:your.email@example.com">nirakarnepal71@gmail.com</a>
-        </div>
-        <div class="contact-row">
-          <div class="contact-ico">📍</div>
-          <span>Kathmandu, Nepal</span>
-        </div>
-        <div class="social-chips">
-          <!-- ★ UPDATE: Replace with your actual profile URLs -->
-          <a href="https://www.linkedin.com/in/nirakar-nepal" target="_blank" rel="noopener" class="chip">LinkedIn</a>
-          <a href="https://scholar.google.com/citations?user=3oTaODkAAAAJ&hl=en" target="_blank" rel="noopener" class="chip">Google Scholar</a>
-          <a href="https://orcid.org/0009-0002-7123-742X" target="_blank" rel="noopener" class="chip">ORCID</a>
-          <a href="https://www.instagram.com/nirakar.14" target="_blank" rel="noopener" class="chip">Instagram</a>
-        </div>
-      </div>
-      <div class="contact-card rev">
-        <p class="contact-card-lbl">Open to</p>
-        <ul class="open-to">
-          <li>Research Collaboration</li>
-          <li>Technical Discussions</li>
-          <li>Academic Networking</li>
-          <li>Project Consultation</li>
-        </ul>
-        <!-- ★ REPLACE: Make sure cv.pdf is in assets/documents/ -->
-        <a href="assets/documents/cv.pdf" download class="btn btn-g" style="margin-top:1.8rem;display:inline-flex">⬇ Download CV</a>
+      <div class="entry">
+        <div class="when">2019 to 2021</div>
+        <div><h3>Intermediate Studies</h3><p class="where">Global School of Science</p><p>Secured A+ grade.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     FOOTER
-     ══════════════════════════════════════════════════ -->
-<footer>
-  <div class="wrap foot-in">
-    <span>© 2025 Nirakar Nepal</span>
-    <span>Electrical Engineer · Pulchowk Campus</span>
-    <a href="#hero" class="foot-top">↑ Top</a>
+<!-- ═════════════ EXPERIENCE ═════════════ -->
+<section id="experience">
+  <div class="wrap cols">
+    <h2>Experience</h2>
+    <div>
+      <!-- ★ ADD A ROLE: copy one "entry" block -->
+      <div class="entry">
+        <div class="when">June to December 2026</div>
+        <div><h3>Electrical Engineering Trainee</h3><p class="where">K&amp;A Power</p><p>Led planning work in power system studies, focused on DER interconnection for National Grid, a New York utility. On projects of around 5 MW, ran CESIR studies in CYME covering voltage violations, overloading and long-term dynamics. Handled protection and coordination in ASPEN, including ground fault detection, overvoltage, equipment withstand ratings and recloser coordination, along with flicker analysis.</p></div>
+      </div>
+      <div class="entry">
+        <div class="when">2024 to 2025</div>
+        <div><h3>President</h3><p class="where">Electrical Club, Pulchowk Campus</p><p>Organized technical workshops, seminars and project events, working with faculty and industry professionals.</p></div>
+      </div>
+      <div class="entry">
+        <div class="when">2022 to 2023</div>
+        <div><h3>Editor</h3><p class="where">The Zerone Magazine, Pulchowk Campus</p><p>Curated and reviewed technical articles and student contributions across engineering disciplines.</p></div>
+      </div>
+    </div>
   </div>
-</footer>
+</section>
+
+<!-- ═════════════ SKILLS ═════════════ -->
+<section id="skills">
+  <div class="wrap cols">
+    <h2>Tools and methods</h2>
+    <div>
+      <!-- ★ ADD A SKILL: copy one "area" line -->
+      <div class="area"><h3>CYME and ASPEN</h3><p>Load flow, interconnection studies, fault analysis and protection coordination.</p></div>
+      <div class="area"><h3>MATLAB and Simulink</h3><p>Dynamic system modeling, power system simulation and control design.</p></div>
+      <div class="area"><h3>Python</h3><p>Optimization, data analysis, automation and numerical methods.</p></div>
+      <div class="area"><h3>COMSOL Multiphysics</h3><p>Finite element, electromagnetic and thermal modeling.</p></div>
+      <div class="area"><h3>Power electronics</h3><p>Converter design, battery storage and hardware-software integration.</p></div>
+      <div class="area"><h3>AutoCAD</h3><p>Electrical drafting and schematic design.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ AWARDS ═════════════ -->
+<section id="awards">
+  <div class="wrap cols">
+    <h2>Awards</h2>
+    <div>
+      <!-- ★ ADD AN AWARD: copy one "entry" block -->
+      <div class="entry">
+        <div class="when">2025</div>
+        <div><h3>Outstanding Paper Award</h3><p class="where">IEEE International Conference on Role of Energy for Sustainable Social Development</p></div>
+      </div>
+      <div class="entry">
+        <div class="when">2025</div>
+        <div><h3>Winner, Energy Hackathon 8.0</h3><p class="where">LOCUS</p><p>Designed and presented a practical solution to improve energy efficiency.</p></div>
+      </div>
+      <div class="entry">
+        <div class="when">2022</div>
+        <div><h3>IOE Full Scholarship</h3><p class="where">Institute of Engineering, Tribhuvan University</p><p>For undergraduate study in electrical engineering.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ CERTIFICATES ═════════════ -->
+<section id="certificates">
+  <div class="wrap cols">
+    <h2>Certificates</h2>
+    <div class="grid">
+      <!-- ★ ADD A CERTIFICATE: copy one <figure>, change the file name and caption -->
+      <figure><button><span class="slot">Certificate 1<img src="assets/images/cert-1.jpg" alt="Certificate 1" onerror="this.remove()"></span></button><figcaption>Certificate name, issuer, year</figcaption></figure>
+      <figure><button><span class="slot">Certificate 2<img src="assets/images/cert-2.jpg" alt="Certificate 2" onerror="this.remove()"></span></button><figcaption>Certificate name, issuer, year</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ PHOTO GALLERY ═════════════ -->
+<section id="gallery">
+  <div class="wrap cols">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <!-- ★ ADD A PHOTO: put it in assets/images/, copy one <figure>, change the file name and caption -->
+      <figure><button><span class="slot">Photo 1<img src="assets/images/photo-1.jpg" alt="Photo 1" onerror="this.remove()"></span></button><figcaption>Photo caption</figcaption></figure>
+      <figure><button><span class="slot">Photo 2<img src="assets/images/photo-2.jpg" alt="Photo 2" onerror="this.remove()"></span></button><figcaption>Photo caption</figcaption></figure>
+      <figure><button><span class="slot">Photo 3<img src="assets/images/photo-3.jpg" alt="Photo 3" onerror="this.remove()"></span></button><figcaption>Photo caption</figcaption></figure>
+      <figure><button><span class="slot">Photo 4<img src="assets/images/photo-4.jpg" alt="Photo 4" onerror="this.remove()"></span></button><figcaption>Photo caption</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ CONTACT ═════════════ -->
+<section id="contact">
+  <div class="wrap cols">
+    <h2>Contact</h2>
+    <div>
+      <p>I welcome research collaboration, technical discussions and academic networking.</p>
+      <a class="email" href="mailto:nirakarnepal71@gmail.com">nirakarnepal71@gmail.com</a>
+      <div class="row">
+        <a href="https://www.linkedin.com/in/nirakar-nepal" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=3oTaODkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0009-0002-7123-742X" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://www.instagram.com/nirakar.14" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Nirakar Nepal</div></footer>
+<dialog id="box"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
 
 <script>
-/* =============================================================
-   PORTFOLIO JAVASCRIPT
-   ============================================================= */
+/* You do not need to edit below this line, except the DER issue texts. */
+const $ = id => document.getElementById(id);
 
-// ── Profile photo: hide initials if photo loads ──────────────
-const profileImg   = document.getElementById('profileImg');
-const photoBox     = document.getElementById('photoBox');
-const photoInitials = document.getElementById('photoInitials');
-if (profileImg) {
-  profileImg.addEventListener('load', () => {
-    photoBox.classList.add('loaded');
-  });
-  profileImg.addEventListener('error', () => {
-    profileImg.style.display = 'none';
-    photoInitials.style.opacity = '0.25';
-  });
+/* ── DER issues. "hot" = diagram parts to highlight ───────────── */
+const ISSUES = [
+ {name:'Overvoltage', colour:'#4a6580', hot:['pcc','line','load'],
+  what:'When load is light, exported power can raise voltage near the plant above limits.',
+  check:'Load flow at minimum daytime load with the plant at full output.',
+  fix:'Have the inverters absorb reactive power (fixed power factor or volt-var), or upgrade the conductor.'},
+ {name:'Undervoltage', colour:'#4a6580', hot:['load','line'],
+  what:'If the plant trips suddenly, voltage can sag until regulators and capacitors respond.',
+  check:'Compare voltages just before and after the plant trips, including at high load.',
+  fix:'Adjust regulator or capacitor controls, or limit the voltage change with reactive power settings.'},
+ {name:'Overloading', colour:'#8a6d2f', hot:['line','xfmr','breaker'],
+  what:'Export, possibly in reverse, can exceed the rating of a line, regulator or transformer.',
+  check:'Compare current with thermal ratings, especially at minimum load.',
+  fix:'Reconductor, upsize equipment or limit export.'},
+ {name:'Voltage flicker', colour:'#76587a', hot:['pcc','load'],
+  what:'Fast output changes, such as passing clouds, cause rapid voltage changes that may be seen as flicker.',
+  check:'Screen rapid voltage change and flicker, for example using IEEE 1453 measures.',
+  fix:'Ramp-rate control, battery smoothing or reactive power control.'},
+ {name:'Ground fault overvoltage', colour:'#9a5f48', hot:['xfmr','line','plant','breaker'],
+  what:'If the utility source opens during a line-to-ground fault while the plant keeps feeding it, healthy phases can see high voltage.',
+  check:'Review the generation-to-load ratio, grounding, inverter test data and equipment withstand ratings.',
+  fix:'Suitable grounding, 3V0 protection or direct transfer trip, depending on the study.'},
+ {name:'Recloser coordination', colour:'#9a5f48', hot:['recloser','breaker'],
+  what:'Added fault current or reverse flow can upset the order in which protective devices operate. Inverters add less fault current than rotating machines.',
+  check:'Fault study and time-current curve comparison with and without the plant.',
+  fix:'Change settings, add directional protection or replace a device.'},
+ {name:'Unintentional islanding', colour:'#9a5f48', hot:['recloser','plant','load'],
+  what:'The plant keeps energizing a section after the utility has disconnected it. IEEE 1547 requires it to stop within 2 seconds.',
+  check:'Compare plant output with the load that could be islanded, and review inverter certification.',
+  fix:'Certified inverter anti-islanding, with direct transfer trip where that is not enough.'}
+];
+function showIssue(i){
+  const d = ISSUES[i];
+  document.querySelectorAll('#issues button').forEach((b,j) => b.setAttribute('aria-pressed', i===j));
+  document.querySelectorAll('#oneline [data-part]').forEach(g => g.classList.toggle('hot', d.hot.includes(g.dataset.part)));
+  $('der').style.setProperty('--tone', d.colour);
+  ['what','check','fix'].forEach(k => $('f-'+k).textContent = d[k]);
 }
+ISSUES.forEach((d,i) => { const b=document.createElement('button'); b.textContent=d.name; b.style.setProperty('--c', d.colour); b.onclick=()=>showIssue(i); $('issues').append(b); });
+showIssue(0);
 
-// ── Navbar: scroll shadow + active link ─────────────────────
-const nav = document.getElementById('nav');
-const navLinks = document.querySelectorAll('.nav-ul a');
-const sections = document.querySelectorAll('section[id]');
+/* ── IEEE 33-bus feeder: [from, to, R ohm, X ohm, load kW, load kvar] ── */
+const LINES = [
+[1,2,.0922,.047,100,60],[2,3,.493,.2511,90,40],[3,4,.366,.1864,120,80],[4,5,.3811,.1941,60,30],[5,6,.819,.707,60,20],
+[6,7,.1872,.6188,200,100],[7,8,.7114,.2351,200,100],[8,9,1.03,.74,60,20],[9,10,1.044,.74,60,20],[10,11,.1966,.065,45,30],
+[11,12,.3744,.1238,60,35],[12,13,1.468,1.155,60,35],[13,14,.5416,.7129,120,80],[14,15,.591,.526,60,10],[15,16,.7463,.545,60,20],
+[16,17,1.289,1.721,60,20],[17,18,.732,.574,90,40],[2,19,.164,.1565,90,40],[19,20,1.5042,1.3554,90,40],[20,21,.4095,.4784,90,40],
+[21,22,.7089,.9373,90,40],[3,23,.4512,.3083,90,50],[23,24,.898,.7091,420,200],[24,25,.896,.7011,420,200],[6,26,.203,.1034,60,25],
+[26,27,.2842,.1447,60,25],[27,28,1.059,.9337,60,20],[28,29,.8042,.7006,120,70],[29,30,.5075,.2585,200,600],[30,31,.9744,.963,150,70],
+[31,32,.3105,.3619,210,100],[32,33,.341,.5302,60,40]];
+const ZB = 12.66*12.66;   // base impedance, 1 MVA base
 
-function onScroll() {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
-  let cur = '';
-  sections.forEach(s => {
-    if (window.scrollY >= s.offsetTop - 90) cur = s.id;
-  });
-  navLinks.forEach(a => {
-    a.classList.toggle('act', a.getAttribute('href') === '#' + cur);
-  });
-}
-window.addEventListener('scroll', onScroll, { passive: true });
-onScroll();
-
-// ── Mobile hamburger ─────────────────────────────────────────
-const ham   = document.getElementById('ham');
-const navUl = document.getElementById('navUl');
-ham.addEventListener('click', () => {
-  navUl.classList.toggle('open');
-  ham.classList.toggle('open');
-});
-navUl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  navUl.classList.remove('open');
-  ham.classList.remove('open');
-}));
-
-// ── Smooth scroll offset for fixed nav ──────────────────────
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const tgt = document.querySelector(a.getAttribute('href'));
-    if (tgt) {
-      e.preventDefault();
-      window.scrollTo({ top: tgt.offsetTop - 68, behavior: 'smooth' });
+/* Backward/forward sweep load flow. gens = [[bus, MW], ...] */
+function loadflow(gens){
+  const vr=new Float64Array(34).fill(1), vi=new Float64Array(34), P=new Float64Array(34), Q=new Float64Array(34);
+  LINES.forEach(l => { P[l[1]]=l[4]/1000; Q[l[1]]=l[5]/1000; });
+  gens.forEach(([b,s]) => P[b]-=s);
+  let ir, ii;
+  for(let it=0; it<7; it++){
+    ir=new Float64Array(34); ii=new Float64Array(34);
+    for(let k=31; k>=0; k--){
+      const [f,t]=LINES[k], d=vr[t]*vr[t]+vi[t]*vi[t];
+      ir[t]+=(P[t]*vr[t]+Q[t]*vi[t])/d; ii[t]+=(P[t]*vi[t]-Q[t]*vr[t])/d;
+      ir[f]+=ir[t]; ii[f]+=ii[t];
     }
-  });
-});
-
-// ── Scroll reveal ────────────────────────────────────────────
-const revEls = document.querySelectorAll('.rev');
-const ro = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('on'); ro.unobserve(e.target); }
-  });
-}, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
-revEls.forEach(el => ro.observe(el));
-
-// ── Gallery lightbox ─────────────────────────────────────────
-const lb      = document.getElementById('lb');
-const lbImg   = document.getElementById('lb-img');
-const lbCap   = document.getElementById('lb-cap');
-let galIdx    = 0;
-
-function galItems() {
-  return Array.from(document.querySelectorAll('.gal-item img')).filter(i => i.style.display !== 'none');
+    for(const [f,t,R,X] of LINES){
+      vr[t]=vr[f]-(R*ir[t]-X*ii[t])/ZB; vi[t]=vi[f]-(R*ii[t]+X*ir[t])/ZB;
+    }
+  }
+  let loss=0, vmin=1, vmax=1; const each=[];
+  for(const [f,t,R] of LINES){
+    const l=(ir[t]*ir[t]+ii[t]*ii[t])*R/ZB*1000; each.push(l); loss+=l;
+    const v=Math.hypot(vr[t],vi[t]); vmin=Math.min(vmin,v); vmax=Math.max(vmax,v);
+  }
+  return {loss, vmin, vmax, each};
 }
-function openLb(idx) {
-  const imgs = galItems();
-  if (!imgs.length) return;
-  galIdx = (idx + imgs.length) % imgs.length;
-  lbImg.src = imgs[galIdx].src;
-  lbCap.textContent = imgs[galIdx].closest('.gal-item').querySelector('.gal-cap')?.textContent || '';
-  lb.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
 
-document.querySelectorAll('.gal-item').forEach((item, i) => {
-  item.addEventListener('click', () => {
-    const imgs = galItems();
-    const img  = item.querySelector('img');
-    openLb(imgs.indexOf(img));
+/* ── NSGA-II: minimise [losses, capacity], voltage must stay below 1.05 pu ── */
+const POP=100, GENS=200, rand=Math.random;
+const bus = () => 2+Math.floor(rand()*32);
+const clamp = x => Math.max(0, Math.min(1.5, x));
+function make(g){
+  const r=loadflow(g), cap=g[0][1]+g[1][1]+g[2][1];
+  const bad=Math.max(0, r.vmax-1.05);
+  return {g, f:[r.loss+bad*1e5, cap+bad*100], loss:r.loss, cap, vmin:r.vmin};
+}
+const dominates = (a,b) => a.f[0]<=b.f[0] && a.f[1]<=b.f[1] && (a.f[0]<b.f[0] || a.f[1]<b.f[1]);
+function select(all){
+  let rest=all.slice(), out=[], rank=0;
+  while(out.length<POP){
+    const front=rest.filter(a => !rest.some(b => dominates(b,a)));
+    rest=rest.filter(a => !front.includes(a));
+    front.forEach(a => {a.rank=rank; a.crowd=0;});
+    [0,1].forEach(m => {
+      front.sort((a,b)=>a.f[m]-b.f[m]);
+      const span=front[front.length-1].f[m]-front[0].f[m] || 1;
+      front[0].crowd=front[front.length-1].crowd=1e9;
+      for(let i=1;i<front.length-1;i++) front[i].crowd+=(front[i+1].f[m]-front[i-1].f[m])/span;
+    });
+    front.sort((a,b)=>b.crowd-a.crowd);
+    out=out.concat(front.slice(0, POP-out.length)); rank++;
+  }
+  return out;
+}
+function parent(p){
+  const a=p[Math.floor(rand()*p.length)], b=p[Math.floor(rand()*p.length)];
+  return a.rank<b.rank || (a.rank===b.rank && a.crowd>b.crowd) ? a : b;
+}
+function child(p){
+  const a=parent(p).g, b=parent(p).g;
+  return make(a.map((x,i) => {
+    let [n,s] = rand()<.5 ? x : b[i];
+    s = x[1]+(b[i][1]-x[1])*(rand()*1.4-.2);
+    if(rand()<.18) n=bus();
+    else if(rand()<.2) n=Math.max(2,Math.min(33,n+(rand()<.5?-1:1)));
+    if(rand()<.3) s+=(rand()-.5)*.3;
+    return [n, clamp(s)];
+  }));
+}
+
+/* ── Drawing ─────────────────────────────────────────────────── */
+const XY={};
+for(let b=1;b<=18;b++) XY[b]=[30+(b-1)*41, 215];
+for(let b=19;b<=22;b++) XY[b]=[XY[2][0]+(b-19)*66+40, 340];
+for(let b=23;b<=25;b++) XY[b]=[XY[3][0]+(b-23)*75+45, 80];
+for(let b=26;b<=33;b++) XY[b]=[XY[6][0]+(b-26)*64+45, 340];
+const base=loadflow([]);
+let pop=[], gen=0, timer=null, best=[];
+
+function paretoFront(){
+  return pop.filter(a => a.rank===0).sort((a,b)=>a.cap-b.cap);
+}
+function draw(){
+  best=paretoFront();
+  const sel=best[Math.round($('pick').value/100*(best.length-1))];
+  const r=loadflow(sel.g);
+  // network
+  let s='';
+  LINES.forEach(([f,t],k) => {
+    const [x1,y1]=XY[f], [x2,y2]=XY[t];
+    s+=`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="#4a6580" stroke-width="${(1.2+Math.sqrt(r.each[k])*1.6).toFixed(1)}" stroke-linecap="round"/>`;
   });
-});
-document.getElementById('lb-close').addEventListener('click', closeLb);
-document.getElementById('lb-next').addEventListener('click', () => openLb(galIdx + 1));
-document.getElementById('lb-prev').addEventListener('click', () => openLb(galIdx - 1));
-lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-document.addEventListener('keydown', e => {
-  if (!lb.classList.contains('open')) return;
-  if (e.key === 'Escape') closeLb();
-  if (e.key === 'ArrowRight') openLb(galIdx + 1);
-  if (e.key === 'ArrowLeft')  openLb(galIdx - 1);
-});
-
-// ── Certificate viewer ───────────────────────────────────────
-function openCert(src) {
-  if (src) window.open(src, '_blank');
+  for(let b=1;b<=33;b++) s+=`<circle cx="${XY[b][0]}" cy="${XY[b][1]}" r="3.5" fill="#fff" stroke="#22303a"/>`;
+  s+=`<rect x="${XY[1][0]-11}" y="204" width="22" height="22" fill="#22303a"/><text x="8" y="250">Source</text>`;
+  sel.g.forEach(([b,mw]) => {
+    if(mw<.02) return;
+    const [x,y]=XY[b];
+    s+=`<circle cx="${x}" cy="${y}" r="${8+mw*11}" fill="#9a5f48" fill-opacity=".22" stroke="#9a5f48" stroke-width="2.5"/><text class="tag" x="${x}" y="${y-14-mw*11}" text-anchor="middle">bus ${b}</text>`;
+  });
+  $('net').innerHTML=s;
+  // trade-off plot
+  const X=c=>60+Math.min(c,4.5)/4.5*415, Y=l=>370-(Math.min(l,220)-40)/180*340;
+  let p='';
+  [50,100,150,200].forEach(l => p+=`<path d="M60 ${Y(l)}H475" stroke="#d9d7cf"/><text x="52" y="${Y(l)+5}" text-anchor="end">${l}</text>`);
+  [0,1,2,3,4].forEach(c => p+=`<text x="${X(c)}" y="393" text-anchor="middle">${c}</text>`);
+  p+=`<text x="475" y="420" text-anchor="end">Installed capacity (MW)</text><text x="10" y="18">Losses (kW)</text>`;
+  pop.forEach(a => { if(a.rank) p+=`<circle cx="${X(a.cap)}" cy="${Y(a.loss)}" r="3" fill="#9a9d9f"/>`; });
+  p+=`<polyline fill="none" stroke="#9a5f48" stroke-width="1.5" points="${best.map(a=>X(a.cap)+','+Y(a.loss)).join(' ')}"/>`;
+  best.forEach(a => p+=`<circle cx="${X(a.cap)}" cy="${Y(a.loss)}" r="3.5" fill="#9a5f48"/>`);
+  p+=`<circle cx="${X(sel.cap)}" cy="${Y(sel.loss)}" r="10" fill="none" stroke="#22303a" stroke-width="2.5"/>`;
+  $('front').innerHTML=p;
+  $('status').textContent=`Generation ${gen} of ${GENS}. The connected points are the best trade-offs found.`;
+  $('r-loss').textContent=sel.loss.toFixed(1)+' kW';
+  $('r-red').textContent=(100*(1-sel.loss/base.loss)).toFixed(1)+'%';
+  $('r-v').textContent=sel.vmin.toFixed(3)+' pu';
+  const on=sel.g.filter(x=>x[1]>=.02).sort((a,b)=>a[0]-b[0]);
+  $('r-sites').innerHTML=on.length ? on.map(x=>`${x[0]}: ${x[1].toFixed(2)}`).join('<br>') : 'None';
 }
+function step(){
+  const kids=[]; for(let i=0;i<POP;i++) kids.push(child(pop));
+  pop=select(pop.concat(kids)); gen++;
+}
+function solve(){
+  clearInterval(timer);
+  pop=select(Array.from({length:POP}, () => make([0,1,2].map(()=>[bus(), rand()*1.5]))));
+  gen=0;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ while(gen<GENS) step(); draw(); return; }
+  draw();
+  timer=setInterval(() => { step(); if(gen<GENS) step(); draw(); if(gen>=GENS) clearInterval(timer); }, 80);
+}
+$('pick').oninput=draw;
+$('rerun').onclick=solve;
+solve();
+
+/* ── Menu and image viewer ───────────────────────────────────── */
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded', $('links').classList.toggle('open'));
+$('links').onclick=()=>$('links').classList.remove('open');
+document.querySelectorAll('figure button').forEach(b => b.onclick=()=>{
+  const img=b.querySelector('img'); if(!img) return;
+  $('box').querySelector('img').src=img.src; $('box').showModal();
+});
 </script>
 </body>
 </html>
